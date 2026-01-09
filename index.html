@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medicine Info App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Medicine Information</h1>
+        <label for="fileInput">Upload medicines (Excel/CSV):</label>
+        <input type="file" id="fileInput" accept=".xlsx,.xls,.csv">
+        <p id="fileInfo"></p>
+        <input type="text" id="searchInput" placeholder="Search Medicine Name">
+        <ul id="suggestions" class="suggestions"></ul>
+        <div id="medicineInfo" class="hidden">
+            <p id="type"></p>
+            <p id="content"></p>
+            <h2>Additional Inputs:</h2>
+            <input type="text" id="doseInput" placeholder="Dose">
+            <input type="text" id="unitsInput" placeholder="Units">
+            <input type="text" id="lotInput" placeholder="Lot Number">
+            <input type="date" id="mfgDateInput" placeholder="Date of Manufacture">
+            
+
+        </div>
+        <button id="addMedicineBtn">Add Medicine</button>
+    <button id="printBtn">Print</button>
+
+     <div id="savedMedicines"></div>
+     <div id="printPage" class="print-page"></div>
+
+
+    </div>
+   
+    <script src="script.js"></script>
+</body>
+</html>
